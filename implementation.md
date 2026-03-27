@@ -94,6 +94,15 @@ rgroup-decomp/
 
 ---
 
+## Key Concepts
+- **R-group decomposition**: `rdRGroupDecomposition.RGroupDecompose` decomposes molecules into a shared core scaffold plus variable R-group substituents at attachment points
+- **Core SMARTS patterns**: User-defined SMARTS string specifies the scaffold; `[*]` attachment points mark where R-groups connect
+- **SAR table construction**: Compound-by-R-group matrix (rows = compounds, columns = Core + R1, R2, ...) with SMILES per cell
+- **Auto-core fallback**: `MurckoScaffold.GetScaffoldForMol` selects the most frequent Murcko scaffold as an automatic core when no SMARTS is provided
+- **Grid visualization**: `Draw.MolsToGridImage` from RDKit renders core + R-group variants as a publication-ready PNG via PIL
+
+---
+
 ## 3. Core SMARTS Strategy
 
 The `--core` argument accepts a SMARTS string. Default: `"N1CCNCC1"` (piperazine).
